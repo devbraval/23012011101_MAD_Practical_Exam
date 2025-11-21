@@ -1,0 +1,229 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="#F5F5F7">
+
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+
+        <!-- Header Banner -->
+        <ImageView
+            android:id="@+id/headerImage"
+            android:layout_width="match_parent"
+            android:layout_height="220dp"
+            android:scaleType="centerCrop"
+            android:src="@drawable/main"/>
+
+
+        <!-- Title Section -->
+        <LinearLayout
+            android:orientation="vertical"
+            android:padding="16dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+
+            <TextView
+                android:text="Tech Conference 2025"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                android:textColor="#000"
+                android:layout_marginBottom="4dp"
+                android:layout_height="wrap_content"
+                android:layout_width="wrap_content"/>
+
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Mehsana, Gujarat | 2.5 km away"
+                android:textSize="14sp"
+                android:textColor="#666"/>
+
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Join us for a deep dive into the future of technology."
+                android:textSize="14sp"
+                android:textColor="#555"
+                android:layout_marginTop="10dp"/>
+
+
+            <!-- Live Update -->
+            <LinearLayout
+                android:orientation="horizontal"
+                android:layout_marginTop="8dp"
+                android:layout_height="wrap_content"
+                android:layout_width="wrap_content">
+
+
+                <View
+                    android:layout_width="10dp"
+                    android:layout_height="10dp"
+                    android:background="@drawable/green_dot"
+                    android:layout_marginRight="6dp"/>
+
+
+                <TextView
+                    android:layout_height="wrap_content"
+                    android:layout_width="wrap_content"
+                    android:text="Live Updates Active"
+                    android:textSize="14sp"
+                    android:textColor="#15A000"/>
+            </LinearLayout>
+
+
+        </LinearLayout>
+
+
+        <!-- Featured Speakers -->
+        <TextView
+            android:layout_height="wrap_content"
+            android:layout_width="wrap_content"
+            android:text="Featured Speakers"
+            android:textStyle="bold"
+            android:textSize="18sp"
+            android:padding="16dp"
+            android:textColor="#000"/>
+
+
+        <HorizontalScrollView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingLeft="12dp">
+
+
+            <LinearLayout
+                android:orientation="horizontal"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content">
+
+
+                <include layout="@layout/item_speaker"/>
+                <include layout="@layout/item_speaker"/>
+                <include layout="@layout/item_speaker"/>
+
+
+            </LinearLayout>
+        </HorizontalScrollView>
+
+
+        <!-- Schedule Section -->
+
+
+        <TextView
+            android:layout_height="wrap_content"
+            android:layout_width="wrap_content"
+            android:text="Schedule"
+            android:textStyle="bold"
+            android:textColor="#000"
+            android:textSize="18sp"
+            android:padding="16dp"/>
+
+
+        <!-- Filter Buttons -->
+        <LinearLayout
+            android:orientation="horizontal"
+            android:layout_width="match_parent"
+            android:paddingLeft="16dp"
+            android:paddingRight="16dp"
+            android:gravity="center"
+            android:layout_height="wrap_content">
+
+
+            <Button
+                android:id="@+id/btnAll"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="ALL"
+                style="@style/Widget.MaterialComponents.Button.OutlinedButton"/>
+
+
+            <Button
+                android:id="@+id/btnKeynote"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="KEYNOTE"
+                android:layout_marginLeft="8dp"
+                style="@style/Widget.MaterialComponents.Button.OutlinedButton"/>
+
+
+            <Button
+                android:id="@+id/btnWorkshop"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="WORKSHOP"
+                android:layout_marginLeft="8dp"
+                style="@style/Widget.MaterialComponents.Button.OutlinedButton"/>
+
+
+            <Button
+                android:id="@+id/btnNetworking"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="NETWORKING"
+                android:layout_marginLeft="8dp"
+                style="@style/Widget.MaterialComponents.Button.OutlinedButton"/>
+
+
+        </LinearLayout>
+
+
+        <!-- Schedule Card -->
+        <include
+            layout="@layout/item_schedule"
+            android:layout_marginTop="16dp"/>
+
+
+        <!-- Bottom Buttons -->
+        <LinearLayout
+            android:orientation="horizontal"
+            android:padding="20dp"
+            android:gravity="space-between"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+
+            <Button
+                android:id="@+id/btnBuyTickets"
+                android:text="Buy Tickets"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_height="50dp"
+                android:background="@drawable/btn_blue"
+                android:textColor="#fff"/>
+
+
+            <Space
+                android:layout_width="12dp"
+                android:layout_height="1dp"/>
+
+
+            <Button
+                android:id="@+id/btnCalendar"
+                android:text="Calendar"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_height="50dp"
+                android:background="@drawable/btn_white"
+                android:textColor="#000"/>
+
+
+        </LinearLayout>
+
+
+    </LinearLayout>
+
+
+</ScrollView>
+
+
+
